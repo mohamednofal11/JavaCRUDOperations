@@ -12,7 +12,7 @@ A desktop **Student Registration & CRUD** application built with **Java Swing**,
 - `LoginPanal.java` — Authentication window.
 - `StudentsPanel.java` — Main CRUD UI and serialization logic.
 
-## How to Run (NetBeans)
-1. Open the project in **NetBeans** under package `javaapplication7`.
-2. Run **Clean and Build**.
-3. Execute `JavaApplication7.java` and sign in with `admin` / `admin`.
+## How to Run (IntelliJ IDEA)
+1. Open the project in **IntelliJ IDEA** and ensure the source files are under package `javaapplication7` with a configured JDK.
+2. Build the project (**Build → Build Project** or `Ctrl+F9`).
+3. Run `JavaApplication7.main()` and sign in with `admin` / `admin`.
